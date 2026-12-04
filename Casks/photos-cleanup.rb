@@ -1,8 +1,8 @@
 # Homebrew cask for Photos Cleanup. Written by the release workflow in
 # khivi/photos-cleanup on every release; don't edit it here.
 cask "photos-cleanup" do
-  version "0.12.1"
-  sha256 "775e1067767ac896020ab8d39924eeaf4a12b1230fd919c25518efe85f2f6bf8"
+  version "0.13.0"
+  sha256 "8749ca167f953501e348cc6d8388aeeef76f9e00e54007caa36dd8a4451b8a30"
 
   url "https://github.com/khivi/photos-cleanup/releases/download/v#{version}/Photos-Cleanup-#{version}.zip"
   name "Photos Cleanup"
