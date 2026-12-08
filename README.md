@@ -1,9 +1,10 @@
 # homebrew-photos-cleanup
 
-Homebrew tap for [Photos Cleanup](https://github.com/khivi/photos-cleanup), a Mac app for reviewing and clearing unwanted photos in the macOS Photos library.
+This tap is retired. Photos Cleanup is now sold in the Mac App Store. For help, see [photos.khivi.com](https://photos.khivi.com/support.html).
 
-Install with `brew install --cask khivi/photos-cleanup/photos-cleanup`. Upgrade with `brew upgrade --cask photos-cleanup`.
+A copy you installed with Homebrew keeps working. To remove it and the tap:
 
-The cask installs the signed, notarized app from each GitHub Release. The release workflow in khivi/photos-cleanup writes `Casks/photos-cleanup.rb`; don't edit it here.
-
-Versions up to 0.3.1 were a formula for the `photos-cleanup` command. To move from it, run `brew uninstall photos-cleanup`, then install the cask.
+```bash
+brew uninstall --cask photos-cleanup
+brew untap khivi/photos-cleanup
+```
